@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sweet Dreams - Nosotros</title>
+
+    <link rel="icon" type="image/png" href="imagenes/inicio1.png">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg bg-light sticky-top">
+        <div class="container-fluid">
+
+            <a class="navbar-brand fw-bold" href="index.html">
+                <img src="imagenes/inicio1.png" width="30" height="30" alt="Logo">
+                Sweet Dreams
+            </a>
+
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse" data-bs-target="#menu"
+                aria-controls="menu" aria-expanded="false"
+                aria-label="Abrir menú">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <div class="collapse navbar-collapse" id="menu">
+
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">
+                            Inicio
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link active fw-bold"
+                            aria-current="page" href="nosotros.html">
+                            Nosotros
+                        </a>
+                    </li>
+
+                    <li class="nav-item dropdown">
+
+                        <a class="nav-link dropdown-toggle" href="#"
+                            role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            Especialidades
+                        </a>
+
+                        <ul class="dropdown-menu">
+
+                            <li>
+                                <a class="dropdown-item" href="index.html#tortas">
+                                    Tortas artesanales
+                                </a>
+                            </li>
+
+                            <li>
+                                <a class="dropdown-item" href="index.html#cupcakes">
+                                    Cupcakes
+                                </a>
+                            </li>
+
+                            <li>
+                                <a class="dropdown-item" href="index.html#macarons">
+                                    Macarons
+                                </a>
+                            </li>
+
+                            <li><hr class="dropdown-divider"></li>
+
+                            <li>
+                                <a class="dropdown-item" href="contacto.html">
+                                    Reservas y pedidos
+                                </a>
+                            </li>
+
+                        </ul>
+
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="tienda.html">
+                            Tienda
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="contacto.html">
+                            Contactos
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="blog.html">
+                            Blog
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="noticias.html">
+                            Noticias
+                        </a>
+                    </li>
+
+                </ul>
+
+                <form class="d-flex" role="search" id="buscador">
+
+                    <input class="form-control me-2"
+                        type="search"
+                        placeholder="Buscar postres..."
+                        aria-label="Buscar"
+                        id="buscarPostre" required>
+
+                    <button class="btn btn-outline-danger" type="submit">
+                        Buscar
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+    </nav>
+
+    <main class="container py-5">
+
+        <section class="text-center mb-4">
+
+            <h1 class="fw-bold text-uppercase">
+                Sobre nosotros
+            </h1>
+
+            <p class="lead text-secondary">
+                Creamos momentos especiales a través de la repostería artesanal.
+            </p>
+
+        </section>
+
+        <div class="row g-4">
+
+            <aside class="col-12 col-lg-3">
+
+                <div class="sticky-lg-top" style="top: 90px;">
+
+                    <div id="menuNosotros"
+                        class="list-group mb-3"
+                        style="--bs-list-group-active-bg: var(--color2);
+                        --bs-list-group-active-border-color: var(--color2);
+                        --bs-list-group-border-color: var(--color5);
+                        --bs-list-group-action-hover-bg: var(--color1);">
+
+                        <a class="list-group-item list-group-item-action active"
+                            href="#historia">
+
+                            <i class="bi bi-book me-2"></i>
+                            Historia
+
+                        </a>
+
+                        <a class="list-group-item list-group-item-action"
+                            href="#pilares">
+
+                            <i class="bi bi-lightbulb me-2"></i>
+                            Pilares
+
+                        </a>
+
+                        <a class="list-group-item list-group-item-action"
+                            href="#equipo">
+
+                            <i class="bi bi-people me-2"></i>
+                            Equipo
+
+                        </a>
+
+                    </div>
+
+                    <button class="btn btn-danger w-100"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#procesoArtesanal"
+                        aria-expanded="false"
+                        aria-controls="procesoArtesanal">
+
+                        <i class="bi bi-chevron-down me-1"></i>
+                        Nuestro proceso artesanal
+
+                    </button>
+
+                    <div class="collapse mt-2" id="procesoArtesanal">
+
+                        <div class="bg-white border rounded p-3">
+
+                            <p class="mb-0">
+                                Seleccionamos cuidadosamente nuestros ingredientes
+                                y elaboramos cada postre de manera artesanal,
+                                cuidando su sabor, presentación y decoración
+                                para ofrecer una experiencia especial a
+                                nuestros clientes.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </aside>
+
+            <div class="col-12 col-lg-9">
+
+                <div class="panel-nosotros bg-white border rounded p-4 position-relative overflow-auto"
+                    data-bs-spy="scroll"
+                    data-bs-target="#menuNosotros"
+                    data-bs-smooth-scroll="true"
+                    data-bs-root-margin="0px 0px -25%"
+                    tabindex="0"
+                    style="height: 68vh; min-height: 360px;">
+
+                    <section id="historia" class="mb-5">
+
+                        <div class="row align-items-center g-4">
+
+                            <div class="col-12 col-md-6">
+
+                                <img src="imagenes/historia.jpg"
+                                    class="img-fluid rounded w-100"
+                                    alt="Historia de Sweet Dreams">
+
+                            </div>
+
+                            <div class="col-12 col-md-6">
+
+                                <h3 class="fw-bold mb-3">
+                                    Nuestra historia
+                                </h3>
+
+                                <p>
+                                    Sweet Dreams nació de la pasión por la
+                                    repostería y el deseo de compartir momentos
+                                    de felicidad a través de nuestros postres.
+                                </p>
+
+                                <p>
+                                    Elaboramos cada producto con ingredientes
+                                    seleccionados, creatividad y dedicación,
+                                    buscando que cada celebración se convierta
+                                    en un recuerdo inolvidable.
+                                </p>
+
+                                <p class="fst-italic text-secondary">
+                                    "Cada postre cuenta una historia y cada
+                                    sabor guarda un recuerdo".
+                                </p>
+
+                                <a href="contacto.html" class="btn btn-danger">
+
+                                    <i class="bi bi-geo-alt-fill"></i>
+                                    Visítanos
+
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </section>
+
+                    <section id="pilares" class="mb-5">
+
+                        <h2 class="fw-bold mb-4">
+                            Nuestros pilares
+                        </h2>
+
+                        <div class="row g-3">
+
+                            <div class="col-12 col-md-4">
+
+                                <div class="bg-white border rounded p-4 text-center h-100">
+
+                                    <i class="bi bi-check-circle-fill text-success fs-1"></i>
+
+                                    <h5 class="fw-bold mt-3">
+                                        Calidad
+                                    </h5>
+
+                                    <p class="text-secondary mb-0">
+                                        Seleccionamos ingredientes frescos
+                                        para garantizar el sabor y la calidad
+                                        de nuestros productos.
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+                            <div class="col-12 col-md-4">
+
+                                <div class="bg-white border rounded p-4 text-center h-100">
+
+                                    <i class="bi bi-lightbulb-fill text-warning fs-1"></i>
+
+                                    <h5 class="fw-bold mt-3">
+                                        Creatividad
+                                    </h5>
+
+                                    <p class="text-secondary mb-0">
+                                        Diseñamos postres únicos y personalizados
+                                        para cada ocasión especial.
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+                            <div class="col-12 col-md-4">
+
+                                <div class="bg-white border rounded p-4 text-center h-100">
+
+                                    <i class="bi bi-heart-fill text-danger fs-1"></i>
+
+                                    <h5 class="fw-bold mt-3">
+                                        Compromiso
+                                    </h5>
+
+                                    <p class="text-secondary mb-0">
+                                        Brindamos una atención cercana y dedicada
+                                        a cada uno de nuestros clientes.
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </section>
+
+                    <section id="equipo" style="min-height: 100%;">
+
+                        <h2 class="fw-bold mb-4">
+                            Nuestro equipo
+                        </h2>
+
+                        <div class="row g-3">
+
+                            <div class="col-12 col-md-6">
+
+                                <div class="equipo bg-white border rounded p-4 text-center h-100">
+
+                                    <img src="imagenes/repostera-1.jpg"
+                                        class="img-fluid rounded-circle border border-2 mb-3"
+                                        alt="Valeria Torres">
+
+                                    <h5 class="fw-bold">
+                                        Valeria Torres
+                                    </h5>
+
+                                    <p class="text-secondary mb-0">
+                                        Especialista en repostería artesanal.
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+                            <div class="col-12 col-md-6">
+
+                                <div class="equipo bg-white border rounded p-4 text-center h-100">
+
+                                    <img src="imagenes/repostera-2.jpg"
+                                        class="img-fluid rounded-circle border border-2 mb-3"
+                                        alt="Camila Flores">
+
+                                    <h5 class="fw-bold">
+                                        Camila Flores
+                                    </h5>
+
+                                    <p class="text-secondary mb-0">
+                                        Especialista en decoración y
+                                        diseño de postres.
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </section>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </main>
+
+    <footer class="bg-dark text-white py-3">
+
+        <div class="container">
+
+            <div class="row align-items-center">
+
+                <div class="col-12 col-md-8 text-center text-md-start">
+
+                    <p class="mb-2">
+                        &copy; Sweet Dreams — Todos los derechos reservados.
+                    </p>
+
+                </div>
+
+                <div class="col-12 col-md-4 text-center">
+
+                    <a href="index.html" class="btn btn-outline-light btn-sm">
+                        Inicio
+                    </a>
+
+                    <a href="nosotros.html" class="btn btn-outline-light btn-sm">
+                        Nosotros
+                    </a>
+
+                    <a href="contacto.html" class="btn btn-outline-light btn-sm">
+                        Contactos
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+    <script>
+
+        const buscador = document.getElementById('buscador');
+        const campo = document.getElementById('buscarPostre');
+
+        buscador.addEventListener('submit', function (evento) {
+
+            evento.preventDefault();
+
+            const texto = campo.value.toLowerCase().trim()
+                .normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+
+            let destino = '';
+
+            if (/torta|pastel/.test(texto)) {
+
+                destino = 'tortas';
+
+            } else if (/cupcake|cukcake|magdalena/.test(texto)) {
+
+                destino = 'cupcakes';
+
+            } else if (/macaron|macarron/.test(texto)) {
+
+                destino = 'macarons';
+
+            }
+
+            if (destino) {
+
+                window.location.href = 'index.html#' + destino;
+
+            } else {
+
+                campo.setCustomValidity(
+                    'Busca tortas, cupcakes o macarons.'
+                );
+
+                campo.reportValidity();
+
+            }
+
+        });
+
+        campo.addEventListener('input', function () {
+
+            campo.setCustomValidity('');
+
+        });
+
+    </script>
+
+</body>
+
+</html>

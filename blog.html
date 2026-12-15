@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sweet Dreams - Blog</title>
+
+    <link rel="icon" type="image/png" href="imagenes/inicio1.png">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg bg-light sticky-top">
+        <div class="container-fluid">
+
+            <a class="navbar-brand fw-bold" href="index.html">
+                <img src="imagenes/inicio1.png" width="30" height="30" alt="Logo">
+                Sweet Dreams
+            </a>
+
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse" data-bs-target="#menu"
+                aria-controls="menu" aria-expanded="false"
+                aria-label="Abrir menú">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <div class="collapse navbar-collapse" id="menu">
+
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Inicio</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="nosotros.html">Nosotros</a>
+                    </li>
+
+                    <li class="nav-item dropdown">
+
+                        <a class="nav-link dropdown-toggle" href="#"
+                            role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            Especialidades
+                        </a>
+
+                        <ul class="dropdown-menu">
+
+                            <li>
+                                <a class="dropdown-item" href="index.html#tortas">
+                                    Tortas artesanales
+                                </a>
+                            </li>
+
+                            <li>
+                                <a class="dropdown-item" href="index.html#cupcakes">
+                                    Cupcakes
+                                </a>
+                            </li>
+
+                            <li>
+                                <a class="dropdown-item" href="index.html#macarons">
+                                    Macarons
+                                </a>
+                            </li>
+
+                            <li><hr class="dropdown-divider"></li>
+
+                            <li>
+                                <a class="dropdown-item" href="contacto.html">
+                                    Reservas y pedidos
+                                </a>
+                            </li>
+
+                        </ul>
+
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="tienda.html">Tienda</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="contacto.html">Contactos</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link active fw-bold"
+                            aria-current="page" href="blog.html">
+                            Blog
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="noticias.html">Noticias</a>
+                    </li>
+
+                </ul>
+
+                <form class="d-flex" role="search" id="buscador">
+
+                    <input class="form-control me-2"
+                        type="search"
+                        placeholder="Buscar postres..."
+                        aria-label="Buscar"
+                        id="buscarPostre" required>
+
+                    <button class="btn btn-outline-danger" type="submit">
+                        Buscar
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+    </nav>
+
+    <main class="container py-5">
+
+        <section class="text-center mb-4">
+
+            <h1 class="fw-bold text-uppercase">
+                Nuestro blog de repostería
+            </h1>
+
+            <p class="lead text-secondary">
+                Descubre recetas, consejos y secretos del maravilloso
+                mundo de la repostería artesanal.
+            </p>
+
+        </section>
+
+        <div class="row g-4">
+
+            <div class="col-12 col-lg-8">
+
+                <h3 class="fw-bold mb-3">
+                    Últimas entradas
+                </h3>
+
+                <article class="card tarjeta-blog border shadow-sm mb-3 overflow-hidden"
+                    id="preparacion">
+
+                    <div class="row g-0">
+
+                        <div class="col-12 col-md-5">
+
+                            <img src="imagenes/blog-preparacion.jpe"
+                                class="img-fluid w-100 h-100 imagen-blog"
+                                style="object-fit: cover; min-height: 220px;"
+                                alt="Preparación de una torta artesanal">
+
+                        </div>
+
+                        <div class="col-12 col-md-7">
+
+                            <div class="card-body">
+
+                                <h5 class="card-title fw-bold">
+                                    Secretos para preparar una torta perfecta
+                                </h5>
+
+                                <p class="card-text text-secondary">
+                                    Descubre cómo conseguir un bizcocho suave,
+                                    esponjoso y delicioso con pequeños consejos
+                                    que harán la diferencia.
+                                </p>
+
+                                <p class="small text-secondary">
+
+                                    <i class="bi bi-calendar3 me-1"></i>
+                                    Publicado el 15 de octubre, 2026
+
+                                </p>
+
+                                <button type="button"
+                                    class="btn btn-danger btn-sm">
+
+                                    Leer artículo completo
+
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+                <article class="card tarjeta-blog border shadow-sm mb-3 overflow-hidden"
+                    id="decoracion">
+
+                    <div class="row g-0">
+
+                        <div class="col-12 col-md-5">
+
+                            <img src="imagenes/blog-decoracion.jpe"
+                                class="img-fluid w-100 h-100 imagen-blog"
+                                style="object-fit: cover; min-height: 220px;"
+                                alt="Decoración artesanal de cupcakes">
+
+                        </div>
+
+                        <div class="col-12 col-md-7">
+
+                            <div class="card-body">
+
+                                <h5 class="card-title fw-bold">
+                                    El arte de decorar cupcakes
+                                </h5>
+
+                                <p class="card-text text-secondary">
+                                    Aprende a combinar colores, cremas y
+                                    diferentes técnicas de decoración para
+                                    crear cupcakes únicos y especiales.
+                                </p>
+
+                                <p class="small text-secondary">
+
+                                    <i class="bi bi-calendar3 me-1"></i>
+                                    Publicado el 1 de noviembre, 2026
+
+                                </p>
+
+                                <button type="button"
+                                    class="btn btn-outline-danger btn-sm">
+
+                                    Leer artículo completo
+
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+                <article class="card tarjeta-blog border shadow-sm mb-3 overflow-hidden"
+                    id="ingredientes">
+
+                    <div class="row g-0">
+
+                        <div class="col-12 col-md-5">
+
+                            <img src="imagenes/blog-ingredientes.jpe"
+                                class="img-fluid w-100 h-100 imagen-blog"
+                                style="object-fit: cover; min-height: 220px;"
+                                alt="Ingredientes para repostería artesanal">
+
+                        </div>
+
+                        <div class="col-12 col-md-7">
+
+                            <div class="card-body">
+
+                                <h5 class="card-title fw-bold">
+                                    La importancia de elegir buenos ingredientes
+                                </h5>
+
+                                <p class="card-text text-secondary">
+                                    Conoce cómo la calidad de los ingredientes
+                                    influye en el sabor, la textura y la
+                                    presentación de nuestros postres.
+                                </p>
+
+                                <p class="small text-secondary">
+
+                                    <i class="bi bi-calendar3 me-1"></i>
+                                    Publicado el 5 de diciembre, 2026
+
+                                </p>
+
+                                <button type="button"
+                                    class="btn btn-outline-danger btn-sm">
+
+                                    Leer artículo completo
+
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+            <aside class="col-12 col-lg-4">
+
+                <div class="bg-white border rounded shadow-sm p-4 mb-4">
+
+                    <h5 class="fw-bold mb-3">
+                        Temas frecuentes
+                    </h5>
+
+                    <hr>
+
+                    <div class="d-grid gap-2">
+
+                        <a href="#preparacion"
+                            class="btn btn-outline-danger text-start">
+
+                            <i class="bi bi-cake me-2"></i>
+                            Preparación de tortas
+
+                        </a>
+
+                        <a href="#decoracion"
+                            class="btn btn-outline-danger text-start">
+
+                            <i class="bi bi-palette me-2"></i>
+                            Decoración de postres
+
+                        </a>
+
+                        <a href="#ingredientes"
+                            class="btn btn-outline-danger text-start">
+
+                            <i class="bi bi-basket me-2"></i>
+                            Ingredientes y consejos
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <div class="bg-white border rounded shadow-sm p-4">
+
+                    <h5 class="fw-bold mb-3">
+
+                        <i class="bi bi-people-fill text-danger me-2"></i>
+                        Sobre nuestra pasión
+
+                    </h5>
+
+                    <p class="text-secondary mb-0">
+                        Somos un equipo apasionado por la repostería
+                        artesanal, la creatividad y los pequeños detalles
+                        que hacen especial cada celebración.
+                        Compartimos nuestros conocimientos para que más
+                        personas disfruten del mundo de los postres.
+                    </p>
+
+                </div>
+
+            </aside>
+
+        </div>
+
+    </main>
+
+    <footer class="bg-dark text-white py-3">
+
+        <div class="container">
+
+            <div class="row align-items-center">
+
+                <div class="col-12 col-md-8 text-center text-md-start">
+
+                    <p class="mb-2">
+                        &copy; Sweet Dreams — Todos los derechos reservados.
+                    </p>
+
+                </div>
+
+                <div class="col-12 col-md-4 text-center">
+
+                    <a href="index.html" class="btn btn-outline-light btn-sm">
+                        Inicio
+                    </a>
+
+                    <a href="nosotros.html" class="btn btn-outline-light btn-sm">
+                        Nosotros
+                    </a>
+
+                    <a href="contacto.html" class="btn btn-outline-light btn-sm">
+                        Contactos
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+    <script>
+
+        const buscador = document.getElementById('buscador');
+        const campo = document.getElementById('buscarPostre');
+
+        buscador.addEventListener('submit', function (evento) {
+
+            evento.preventDefault();
+
+            const texto = campo.value.toLowerCase().trim()
+                .normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+
+            let destino = '';
+
+            if (/torta|pastel/.test(texto)) {
+
+                destino = 'tortas';
+
+            } else if (/cupcake|magdalena/.test(texto)) {
+
+                destino = 'cupcakes';
+
+            } else if (/macaron|macarron/.test(texto)) {
+
+                destino = 'macarons';
+
+            }
+
+            if (destino) {
+
+                window.location.href = 'index.html#' + destino;
+
+            } else {
+
+                campo.setCustomValidity(
+                    'Busca tortas, cupcakes o macarons.'
+                );
+
+                campo.reportValidity();
+
+            }
+
+        });
+
+        campo.addEventListener('input', function () {
+
+            campo.setCustomValidity('');
+
+        });
+
+    </script>
+
+</body>
+
+</html>

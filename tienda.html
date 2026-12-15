@@ -1,0 +1,953 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sweet Dreams - Tienda</title>
+
+    <link rel="icon" type="image/png" href="imagenes/inicio1.png">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg bg-light sticky-top">
+        <div class="container-fluid">
+
+            <a class="navbar-brand fw-bold" href="index.html">
+                <img src="imagenes/inicio1.png" width="30" height="30" alt="Logo">
+                Sweet Dreams
+            </a>
+
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse" data-bs-target="#menu"
+                aria-controls="menu" aria-expanded="false"
+                aria-label="Abrir menú">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="menu">
+
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Inicio</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="nosotros.html">Nosotros</a>
+                    </li>
+
+                    <li class="nav-item dropdown">
+
+                        <a class="nav-link dropdown-toggle" href="#"
+                            role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            Especialidades
+                        </a>
+
+                        <ul class="dropdown-menu">
+
+                            <li>
+                                <a class="dropdown-item" href="index.html#tortas">
+                                    Tortas artesanales
+                                </a>
+                            </li>
+
+                            <li>
+                                <a class="dropdown-item" href="index.html#cupcakes">
+                                    Cupcakes
+                                </a>
+                            </li>
+
+                            <li>
+                                <a class="dropdown-item" href="index.html#macarons">
+                                    Macarons
+                                </a>
+                            </li>
+
+                            <li><hr class="dropdown-divider"></li>
+
+                            <li>
+                                <a class="dropdown-item" href="contacto.html">
+                                    Reservas y pedidos
+                                </a>
+                            </li>
+
+                        </ul>
+
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link active fw-bold"
+                            aria-current="page" href="tienda.html">
+                            Tienda
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="contacto.html">Contactos</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="blog.html">Blog</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="noticias.html">Noticias</a>
+                    </li>
+
+                </ul>
+
+                <form class="d-flex" role="search" id="buscador">
+
+                    <input class="form-control me-2"
+                        type="search"
+                        placeholder="Buscar postres..."
+                        aria-label="Buscar"
+                        id="buscarPostre" required>
+
+                    <button class="btn btn-outline-danger" type="submit">
+                        Buscar
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+    </nav>
+
+    <main class="container py-5">
+
+        <section class="text-center mb-4">
+
+            <h1 class="fw-bold text-uppercase">
+                Nuestros productos
+            </h1>
+
+            <p class="lead text-secondary">
+                Explora nuestra selección de tortas, cupcakes y macarons
+                elaborados artesanalmente.
+            </p>
+
+            <button type="button"
+                class="btn btn-outline-danger btn-sm"
+                data-bs-toggle="popover"
+                data-bs-placement="bottom"
+                data-bs-title="Información de envío"
+                data-bs-content="Realizamos entregas en Lima. Los pedidos deben realizarse con anticipación y el costo de envío depende de la ubicación.">
+
+                <i class="bi bi-truck"></i>
+                Información de envío
+
+            </button>
+
+        </section>
+
+        <ul class="nav nav-tabs mb-4"
+            id="categorias"
+            role="tablist"
+            style="--bs-nav-tabs-link-active-color: var(--color3);
+            --bs-nav-tabs-link-active-bg: var(--color2);
+            --bs-nav-tabs-link-active-border-color: var(--color2);
+            --bs-nav-tabs-border-color: var(--color5);">
+
+            <li class="nav-item" role="presentation">
+
+                <button class="nav-link active"
+                    id="tortas-tab"
+                    data-bs-toggle="tab"
+                    data-bs-target="#categoriaTortas"
+                    type="button"
+                    role="tab"
+                    aria-controls="categoriaTortas"
+                    aria-selected="true">
+
+                    <i class="bi bi-cake2"></i>
+                    Tortas y cupcakes
+
+                </button>
+
+            </li>
+
+            <li class="nav-item" role="presentation">
+
+                <button class="nav-link"
+                    id="macarons-tab"
+                    data-bs-toggle="tab"
+                    data-bs-target="#categoriaMacarons"
+                    type="button"
+                    role="tab"
+                    aria-controls="categoriaMacarons"
+                    aria-selected="false">
+
+                    <i class="bi bi-heart"></i>
+                    Macarons
+
+                </button>
+
+            </li>
+
+        </ul>
+
+        <div class="tab-content">
+
+            <div class="tab-pane fade show active"
+                id="categoriaTortas"
+                role="tabpanel"
+                aria-labelledby="tortas-tab"
+                tabindex="0">
+
+                <h3 class="fw-bold mb-3">
+                    Tortas y cupcakes artesanales
+                </h3>
+
+                <div class="row g-4">
+
+                    <div class="col-12 col-md-6 col-lg-4">
+
+                        <div class="producto bg-white border rounded overflow-hidden h-100 d-flex flex-column"
+                            data-nombre="Torta artesanal clásica"
+                            data-precio="S/ 65.00"
+                            data-detalle="Bizcocho suave con crema y decoración artesanal. Rinde aproximadamente 8 porciones.">
+
+                            <img src="imagenes/torta.jpg"
+                                class="img-fluid w-100"
+                                alt="Torta artesanal clásica">
+
+                            <div class="p-3 d-flex flex-column flex-grow-1">
+
+                                <h5 class="fw-bold text-center">
+                                    Torta artesanal clásica
+                                </h5>
+
+                                <p class="text-secondary text-center">
+                                    Bizcocho suave con crema y una delicada
+                                    decoración artesanal.
+                                </p>
+
+                                <div class="d-flex justify-content-between align-items-center mt-auto">
+
+                                    <span class="fw-bold text-danger fs-5">
+                                        S/ 65.00
+                                    </span>
+
+                                    <div>
+
+                                        <button type="button"
+                                            class="btn btn-danger btn-sm info-producto"
+                                            title="Información del producto"
+                                            aria-label="Información de torta artesanal clásica"
+                                            data-bs-toggle="modal"
+                                            data-bs-target="#fichaProducto">
+
+                                            <i class="bi bi-info-circle"></i>
+
+                                        </button>
+
+                                        <button type="button"
+                                            class="btn btn-outline-danger btn-sm"
+                                            data-bs-toggle="modal"
+                                            data-bs-target="#fichaProducto">
+                                            Ficha
+                                        </button>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-4">
+
+                        <div class="producto bg-white border rounded overflow-hidden h-100 d-flex flex-column"
+                            data-nombre="Torta de chocolate"
+                            data-precio="S/ 75.00"
+                            data-detalle="Bizcocho húmedo de cacao con relleno y cobertura de chocolate. Rinde aproximadamente 10 porciones.">
+
+                            <img src="imagenes/torta-chocolate.jpe"
+                                class="img-fluid w-100"
+                                alt="Torta de chocolate">
+
+                            <div class="p-3 d-flex flex-column flex-grow-1">
+
+                                <h5 class="fw-bold text-center">
+                                    Torta de chocolate
+                                </h5>
+
+                                <p class="text-secondary text-center">
+                                    Delicioso bizcocho de chocolate con
+                                    una irresistible cobertura cremosa.
+                                </p>
+
+                                <div class="d-flex justify-content-between align-items-center mt-auto">
+
+                                    <span class="fw-bold text-danger fs-5">
+                                        S/ 75.00
+                                    </span>
+
+                                    <div>
+
+                                        <button type="button"
+                                            class="btn btn-danger btn-sm info-producto"
+                                            title="Información del producto"
+                                            aria-label="Información de torta de chocolate"
+                                            data-bs-toggle="modal"
+                                            data-bs-target="#fichaProducto">
+
+                                            <i class="bi bi-info-circle"></i>
+
+                                        </button>
+
+                                        <button type="button"
+                                            class="btn btn-outline-danger btn-sm"
+                                            data-bs-toggle="modal"
+                                            data-bs-target="#fichaProducto">
+                                            Ficha
+                                        </button>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-4">
+
+                        <div class="producto bg-white border rounded overflow-hidden h-100 d-flex flex-column"
+                            data-nombre="Torta de fresas"
+                            data-precio="S/ 80.00"
+                            data-detalle="Bizcocho de vainilla con capas de crema y fresas. Rinde aproximadamente 10 porciones.">
+
+                            <img src="imagenes/torta-fresa.jpe"
+                                class="img-fluid w-100"
+                                alt="Torta de fresas">
+
+                            <div class="p-3 d-flex flex-column flex-grow-1">
+
+                                <h5 class="fw-bold text-center">
+                                    Torta de fresas
+                                </h5>
+
+                                <p class="text-secondary text-center">
+                                    Una combinación de fresas, crema suave
+                                    y bizcocho artesanal.
+                                </p>
+
+                                <div class="d-flex justify-content-between align-items-center mt-auto">
+
+                                    <span class="fw-bold text-danger fs-5">
+                                        S/ 80.00
+                                    </span>
+
+                                    <div>
+
+                                        <button type="button"
+                                            class="btn btn-danger btn-sm info-producto"
+                                            title="Información del producto"
+                                            aria-label="Información de torta de fresas"
+                                            data-bs-toggle="modal"
+                                            data-bs-target="#fichaProducto">
+
+                                            <i class="bi bi-info-circle"></i>
+
+                                        </button>
+
+                                        <button type="button"
+                                            class="btn btn-outline-danger btn-sm"
+                                            data-bs-toggle="modal"
+                                            data-bs-target="#fichaProducto">
+                                            Ficha
+                                        </button>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-4">
+
+                        <div class="producto bg-white border rounded overflow-hidden h-100 d-flex flex-column"
+                            data-nombre="Cupcakes personalizados"
+                            data-precio="S/ 8.00"
+                            data-detalle="Cupcakes con decoración personalizada según la temática y colores de tu celebración. Precio por unidad.">
+
+                            <img src="imagenes/cupcake.jpg"
+                                class="img-fluid w-100"
+                                alt="Cupcakes personalizados">
+
+                            <div class="p-3 d-flex flex-column flex-grow-1">
+
+                                <h5 class="fw-bold text-center">
+                                    Cupcakes personalizados
+                                </h5>
+
+                                <p class="text-secondary text-center">
+                                    Pequeños postres con diseños especiales
+                                    para cada celebración.
+                                </p>
+
+                                <div class="d-flex justify-content-between align-items-center mt-auto">
+
+                                    <span class="fw-bold text-danger fs-5">
+                                        S/ 8.00
+                                    </span>
+
+                                    <div>
+
+                                        <button type="button"
+                                            class="btn btn-danger btn-sm info-producto"
+                                            title="Información del producto"
+                                            aria-label="Información de cupcakes personalizados"
+                                            data-bs-toggle="modal"
+                                            data-bs-target="#fichaProducto">
+
+                                            <i class="bi bi-info-circle"></i>
+
+                                        </button>
+
+                                        <button type="button"
+                                            class="btn btn-outline-danger btn-sm"
+                                            data-bs-toggle="modal"
+                                            data-bs-target="#fichaProducto">
+                                            Ficha
+                                        </button>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-4">
+
+                        <div class="producto bg-white border rounded overflow-hidden h-100 d-flex flex-column"
+                            data-nombre="Cupcake de vainilla"
+                            data-precio="S/ 6.00"
+                            data-detalle="Bizcocho de vainilla con una suave cobertura de crema de mantequilla. Precio por unidad.">
+
+                            <img src="imagenes/cupcake-vainilla.jpe"
+                                class="img-fluid w-100"
+                                alt="Cupcake de vainilla">
+
+                            <div class="p-3 d-flex flex-column flex-grow-1">
+
+                                <h5 class="fw-bold text-center">
+                                    Cupcake de vainilla
+                                </h5>
+
+                                <p class="text-secondary text-center">
+                                    Suave bizcocho de vainilla con
+                                    una delicada cobertura de crema.
+                                </p>
+
+                                <div class="d-flex justify-content-between align-items-center mt-auto">
+
+                                    <span class="fw-bold text-danger fs-5">
+                                        S/ 6.00
+                                    </span>
+
+                                    <div>
+
+                                        <button type="button"
+                                            class="btn btn-danger btn-sm info-producto"
+                                            title="Información del producto"
+                                            aria-label="Información de cupcake de vainilla"
+                                            data-bs-toggle="modal"
+                                            data-bs-target="#fichaProducto">
+
+                                            <i class="bi bi-info-circle"></i>
+
+                                        </button>
+
+                                        <button type="button"
+                                            class="btn btn-outline-danger btn-sm"
+                                            data-bs-toggle="modal"
+                                            data-bs-target="#fichaProducto">
+                                            Ficha
+                                        </button>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-4">
+
+                        <div class="producto bg-white border rounded overflow-hidden h-100 d-flex flex-column"
+                            data-nombre="Cupcake de chocolate"
+                            data-precio="S/ 7.00"
+                            data-detalle="Cupcake de cacao con cobertura de chocolate. Ideal para regalar o compartir. Precio por unidad.">
+
+                            <img src="imagenes/cupcake-chocolate.jpe"
+                                class="img-fluid w-100"
+                                alt="Cupcake de chocolate">
+
+                            <div class="p-3 d-flex flex-column flex-grow-1">
+
+                                <h5 class="fw-bold text-center">
+                                    Cupcake de chocolate
+                                </h5>
+
+                                <p class="text-secondary text-center">
+                                    Un pequeño antojo con intenso
+                                    sabor a chocolate y crema.
+                                </p>
+
+                                <div class="d-flex justify-content-between align-items-center mt-auto">
+
+                                    <span class="fw-bold text-danger fs-5">
+                                        S/ 7.00
+                                    </span>
+
+                                    <div>
+
+                                        <button type="button"
+                                            class="btn btn-danger btn-sm info-producto"
+                                            title="Información del producto"
+                                            aria-label="Información de cupcake de chocolate"
+                                            data-bs-toggle="modal"
+                                            data-bs-target="#fichaProducto">
+
+                                            <i class="bi bi-info-circle"></i>
+
+                                        </button>
+
+                                        <button type="button"
+                                            class="btn btn-outline-danger btn-sm"
+                                            data-bs-toggle="modal"
+                                            data-bs-target="#fichaProducto">
+                                            Ficha
+                                        </button>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="tab-pane fade"
+                id="categoriaMacarons"
+                role="tabpanel"
+                aria-labelledby="macarons-tab"
+                tabindex="0">
+
+                <h3 class="fw-bold mb-3">
+                    Macarons artesanales
+                </h3>
+
+                <div class="row g-4">
+
+                    <div class="col-12 col-md-6 col-lg-4">
+
+                        <div class="producto bg-white border rounded overflow-hidden h-100 d-flex flex-column"
+                            data-nombre="Macarons surtidos"
+                            data-precio="S/ 28.00"
+                            data-detalle="Caja de seis macarons elaborados con harina de almendras y rellenos de diferentes sabores.">
+
+                            <img src="imagenes/macarron.jpg"
+                                class="img-fluid w-100"
+                                alt="Macarons surtidos">
+
+                            <div class="p-3 d-flex flex-column flex-grow-1">
+
+                                <h5 class="fw-bold text-center">
+                                    Macarons surtidos
+                                </h5>
+
+                                <p class="text-secondary text-center">
+                                    Una selección de sabores y colores
+                                    para disfrutar en cualquier ocasión.
+                                </p>
+
+                                <div class="d-flex justify-content-between align-items-center mt-auto">
+
+                                    <span class="fw-bold text-danger fs-5">
+                                        S/ 28.00
+                                    </span>
+
+                                    <div>
+
+                                        <button type="button"
+                                            class="btn btn-danger btn-sm info-producto"
+                                            title="Información del producto"
+                                            aria-label="Información de macarons surtidos"
+                                            data-bs-toggle="modal"
+                                            data-bs-target="#fichaProducto">
+
+                                            <i class="bi bi-info-circle"></i>
+
+                                        </button>
+
+                                        <button type="button"
+                                            class="btn btn-outline-danger btn-sm"
+                                            data-bs-toggle="modal"
+                                            data-bs-target="#fichaProducto">
+                                            Ficha
+                                        </button>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-4">
+
+                        <div class="producto bg-white border rounded overflow-hidden h-100 d-flex flex-column"
+                            data-nombre="Macarons de fresa"
+                            data-precio="S/ 30.00"
+                            data-detalle="Caja de seis macarons de almendras con relleno de fresa y una delicada presentación en tonos rosados.">
+
+                            <img src="imagenes/macaron-fresa.jpe"
+                                class="img-fluid w-100"
+                                alt="Macarons de fresa">
+
+                            <div class="p-3 d-flex flex-column flex-grow-1">
+
+                                <h5 class="fw-bold text-center">
+                                    Macarons de fresa
+                                </h5>
+
+                                <p class="text-secondary text-center">
+                                    Delicados macarons rosados con
+                                    un dulce relleno de fresa.
+                                </p>
+
+                                <div class="d-flex justify-content-between align-items-center mt-auto">
+
+                                    <span class="fw-bold text-danger fs-5">
+                                        S/ 30.00
+                                    </span>
+
+                                    <div>
+
+                                        <button type="button"
+                                            class="btn btn-danger btn-sm info-producto"
+                                            title="Información del producto"
+                                            aria-label="Información de macarons de fresa"
+                                            data-bs-toggle="modal"
+                                            data-bs-target="#fichaProducto">
+
+                                            <i class="bi bi-info-circle"></i>
+
+                                        </button>
+
+                                        <button type="button"
+                                            class="btn btn-outline-danger btn-sm"
+                                            data-bs-toggle="modal"
+                                            data-bs-target="#fichaProducto">
+                                            Ficha
+                                        </button>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-4">
+
+                        <div class="producto bg-white border rounded overflow-hidden h-100 d-flex flex-column"
+                            data-nombre="Macarons de pistacho"
+                            data-precio="S/ 32.00"
+                            data-detalle="Caja de seis macarons artesanales con relleno de pistacho, de textura delicada y sabor suave.">
+
+                            <img src="imagenes/macaron-pistacho.jpe"
+                                class="img-fluid w-100"
+                                alt="Macarons de pistacho">
+
+                            <div class="p-3 d-flex flex-column flex-grow-1">
+
+                                <h5 class="fw-bold text-center">
+                                    Macarons de pistacho
+                                </h5>
+
+                                <p class="text-secondary text-center">
+                                    Una combinación de almendras
+                                    y un cremoso relleno de pistacho.
+                                </p>
+
+                                <div class="d-flex justify-content-between align-items-center mt-auto">
+
+                                    <span class="fw-bold text-danger fs-5">
+                                        S/ 32.00
+                                    </span>
+
+                                    <div>
+
+                                        <button type="button"
+                                            class="btn btn-danger btn-sm info-producto"
+                                            title="Información del producto"
+                                            aria-label="Información de macarons de pistacho"
+                                            data-bs-toggle="modal"
+                                            data-bs-target="#fichaProducto">
+
+                                            <i class="bi bi-info-circle"></i>
+
+                                        </button>
+
+                                        <button type="button"
+                                            class="btn btn-outline-danger btn-sm"
+                                            data-bs-toggle="modal"
+                                            data-bs-target="#fichaProducto">
+                                            Ficha
+                                        </button>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </main>
+
+    <div class="modal fade"
+        id="fichaProducto"
+        tabindex="-1"
+        aria-labelledby="tituloModal"
+        aria-hidden="true">
+
+        <div class="modal-dialog modal-dialog-centered">
+
+            <div class="modal-content">
+
+                <div class="modal-header">
+
+                    <h5 class="modal-title fw-bold" id="tituloModal">
+                        Detalle del producto
+                    </h5>
+
+                    <button type="button"
+                        class="btn-close"
+                        data-bs-dismiss="modal"
+                        aria-label="Cerrar">
+                    </button>
+
+                </div>
+
+                <div class="modal-body">
+
+                    <h6 class="fw-bold text-danger mb-3"
+                        id="nombreProducto">
+                    </h6>
+
+                    <p class="text-secondary mb-0"
+                        id="detalleProducto">
+                    </p>
+
+                </div>
+
+                <div class="modal-footer">
+
+                    <a href="contacto.html" class="btn btn-danger">
+                        Solicitar pedido
+                    </a>
+
+                    <button type="button"
+                        class="btn btn-secondary"
+                        data-bs-dismiss="modal">
+                        Cerrar
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <footer class="bg-dark text-white py-3">
+
+        <div class="container">
+
+            <div class="row align-items-center">
+
+                <div class="col-12 col-md-8 text-center text-md-start">
+
+                    <p class="mb-2">
+                        &copy; Sweet Dreams — Todos los derechos reservados.
+                    </p>
+
+                </div>
+
+                <div class="col-12 col-md-4 text-center">
+
+                    <a href="index.html" class="btn btn-outline-light btn-sm">
+                        Inicio
+                    </a>
+
+                    <a href="nosotros.html" class="btn btn-outline-light btn-sm">
+                        Nosotros
+                    </a>
+
+                    <a href="contacto.html" class="btn btn-outline-light btn-sm">
+                        Contactos
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+    <script>
+
+        document.querySelectorAll('.info-producto').forEach(function (elemento) {
+
+            new bootstrap.Tooltip(elemento, {
+                placement: 'top',
+                trigger: 'hover focus'
+            });
+
+        });
+
+        document.querySelectorAll('[data-bs-toggle="popover"]').forEach(function (elemento) {
+
+            new bootstrap.Popover(elemento);
+
+        });
+
+        const fichaProducto = document.getElementById('fichaProducto');
+
+        fichaProducto.addEventListener('show.bs.modal', function (evento) {
+
+            const boton = evento.relatedTarget;
+
+            if (!boton) return;
+
+            const producto = boton.closest('.producto');
+
+            if (!producto) return;
+
+            const tooltip = bootstrap.Tooltip.getInstance(boton);
+
+            if (tooltip) {
+                tooltip.hide();
+            }
+
+            const nombre = producto.dataset.nombre;
+            const precio = producto.dataset.precio;
+            const detalle = producto.dataset.detalle;
+
+            document.getElementById('nombreProducto').textContent =
+                nombre + ' — ' + precio;
+
+            document.getElementById('detalleProducto').textContent =
+                detalle;
+
+        });
+
+        const buscador = document.getElementById('buscador');
+        const campo = document.getElementById('buscarPostre');
+
+        buscador.addEventListener('submit', function (evento) {
+
+            evento.preventDefault();
+
+            const texto = campo.value.toLowerCase().trim()
+                .normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+
+            let pestaña = '';
+
+            if (/torta|pastel|cupcake|magdalena/.test(texto)) {
+
+                pestaña = 'tortas-tab';
+
+            } else if (/macaron|macarron/.test(texto)) {
+
+                pestaña = 'macarons-tab';
+
+            }
+
+            if (pestaña) {
+
+                bootstrap.Tab.getOrCreateInstance(
+                    document.getElementById(pestaña)
+                ).show();
+
+                document.getElementById('categorias').scrollIntoView({
+                    behavior: 'smooth',
+                    block: 'center'
+                });
+
+            } else {
+
+                campo.setCustomValidity(
+                    'Busca tortas, cupcakes o macarons.'
+                );
+
+                campo.reportValidity();
+
+            }
+
+        });
+
+        campo.addEventListener('input', function () {
+
+            campo.setCustomValidity('');
+
+        });
+
+    </script>
+
+</body>
+
+</html>
